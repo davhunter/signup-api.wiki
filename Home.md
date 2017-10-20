@@ -1,0 +1,1 @@
+A simple MuleSoft project that does nothing except to depend on the [Customer API](https://github.com/davhunter/customer-api) project. This project's purpose in life is to demonstrate error handling when calling another API: the HTTP request is set to allow through `HTTP 404` responses, so that it can handle them in code.
